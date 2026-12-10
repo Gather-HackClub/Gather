@@ -3,7 +3,7 @@ Official website of gather hackclub.
 ## Description
 A website for Gather Hackclub MAde to apply for Boba drops.
 ### ScreenShots
-![Why are you reading this raw](https://user-cdn.hackclub-assets.com/01a21e03-41d5-7374-80d2-80d9f002c183/6db8e840-adfd-461c-8141-360784f856a7.png)
+![Why are you reading this raw](https://user-cdn.hackclub-assets.com/01a26135-3288-7059-9702-18ffbd1fb716/Capture.PNG)
 ## Getting Started
 ### Dependencies
 * A modern Browser

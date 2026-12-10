@@ -1,0 +1,13 @@
+body{
+    font-family: sans-serif;
+}
+
+:root {
+  --ink: #351b18;
+  --muted: #765c52;
+  --orange: #f15a24;
+  --gold: #ffbd43;
+  --cream: #fff8e9;
+  --paper: #fffdf7;
+  --line: #eadcc7;
+}
